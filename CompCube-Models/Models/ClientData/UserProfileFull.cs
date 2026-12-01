@@ -9,6 +9,7 @@ public class UserProfileFull(
     string? beatKhanaId, 
     string avatarUrl, 
     Flair[] flairs, 
+    string[] permissions,
     bool banned, 
     DateTimeOffset? lastPlayed, 
     DateTimeOffset joinDate, 
@@ -29,6 +30,9 @@ public class UserProfileFull(
 
     [JsonProperty("flair")]
     public Flair[] Flairs { get; private set; } = flairs;
+    
+    [JsonProperty("permissions")]
+    public string[] Permissions { get; private set; } = permissions;
 
     [JsonProperty("banned")]
     public bool Banned { get; private set; } = banned;
