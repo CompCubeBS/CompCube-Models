@@ -8,6 +8,7 @@ public class UserProfile(
     string userName, 
     string platformId, 
     string avatarUrl, 
+    string country,
     bool banned,
     Flair[] flairs, 
     CompetitiveInfo competitiveStats)
@@ -17,6 +18,9 @@ public class UserProfile(
     
     [JsonProperty("userName")]
     public string UserName { get; } = userName;
+
+    [JsonProperty("country")] 
+    public string Country { get; } = country;
     
     [JsonProperty("banned")]
     public bool Banned { get; } = banned;

@@ -8,6 +8,7 @@ public class UserProfileFull(
     string platformId, 
     string? beatKhanaId, 
     string avatarUrl, 
+    string country,
     Flair[] flairs, 
     string[] permissions,
     bool banned, 
@@ -27,6 +28,9 @@ public class UserProfileFull(
 
     [JsonProperty("avatarUrl")]
     public string AvatarUrl { get; private set; } = avatarUrl;
+    
+    [JsonProperty("country")]
+    public string Country { get; private set; } = country;
 
     [JsonProperty("flair")]
     public Flair[] Flairs { get; private set; } = flairs;
