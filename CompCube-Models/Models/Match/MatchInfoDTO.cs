@@ -8,6 +8,8 @@ public class MatchInfoDTO(
     string guid,
     UserProfileFull redUserProfile,
     UserProfileFull blueUserProfile,
+    MatchHandDTO redHandData,
+    MatchHandDTO blueHandData,
     bool unfinished,
     int eloTransfer,
     DateTimeOffset startTime,
@@ -16,6 +18,10 @@ public class MatchInfoDTO(
     public string guid { get; } = guid;
     public UserProfileFull redUserProfile { get; } = redUserProfile;
     public UserProfileFull blueUserProfile { get; } = blueUserProfile;
+    
+    public MatchHandDTO redHandData { get; } = redHandData;
+    public MatchHandDTO blueHandData { get; } = blueHandData;
+    
     public bool unfinished { get; } = unfinished;
     public int eloTransfer { get; } = eloTransfer;
     public DateTimeOffset startTime { get; } = startTime;
