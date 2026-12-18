@@ -16,7 +16,7 @@ public class UserProfile(
     [JsonProperty("guid")]
     public string Guid { get; } = guid;
     
-    [JsonProperty("userName")]
+    [JsonProperty("username")]
     public string UserName { get; } = userName;
 
     [JsonProperty("country")] 
