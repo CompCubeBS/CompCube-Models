@@ -4,6 +4,7 @@ namespace CompCube_Models.Models.ClientData;
 
 [method: JsonConstructor]
 public class UserProfileFull(
+    string guid,
     string username, 
     string platformId, 
     string? beatKhanaId, 
@@ -17,6 +18,9 @@ public class UserProfileFull(
     DateTimeOffset lastUpdated,
     CompetitiveInfo[] allCompetitiveData)
 {
+    [JsonProperty("guid")]
+    public string Guid { get; private set; } = guid;
+    
     [JsonProperty("username")]
     public string Username { get; private set; } = username;
 
