@@ -1,5 +1,4 @@
 using CompCube_Models.Models.ClientData;
-using CompCube_Server.Data.Schema;
 using Newtonsoft.Json;
 
 namespace CompCube_Server.Models.CompCube_Models.Models.Report;
@@ -12,7 +11,7 @@ public class PlayerReportDTO(string guid,
     string source,
     string reason,
     string? associatedMatchGuid,
-    PlayerReport.ReportActionStatus status)
+    PlayerReportDTO.ReportActionStatus status)
 {
     public string Guid { get; } = guid;
     public string ReporterGuid { get; } = reporterGuid;
@@ -21,5 +20,12 @@ public class PlayerReportDTO(string guid,
     public string Source { get; } = source;
     public string Reason { get; } = reason;
     public string? AssociatedMatchGuid { get; } = associatedMatchGuid;
-    public PlayerReport.ReportActionStatus Status { get; } = status;
+    public PlayerReportDTO.ReportActionStatus Status { get; } = status;
+
+    public enum ReportActionStatus
+    {
+        ActionTaken,
+        NoActionTaken,
+        Resolved
+    }
 }
