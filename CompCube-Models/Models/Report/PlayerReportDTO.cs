@@ -26,6 +26,6 @@ public class PlayerReportDTO(string guid,
     {
         ActionTaken,
         NoActionTaken,
-        Resolved
+        Unresolved
     }
 }
